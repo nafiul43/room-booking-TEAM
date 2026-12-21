@@ -39,5 +39,13 @@
       "CLAUDECODE",
       "CLAUDE_CODE_SESSION_ID"
     ]
+  },
+  "modelsAnswer": {
+    "schemaVersion": 1,
+    "kept": true
+  },
+  "providers": {
+    "schemaVersion": 1,
+    "provider": "current"
   }
 }

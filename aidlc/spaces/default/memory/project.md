@@ -58,11 +58,43 @@
 <!-- Format: - NEVER [behavior] (affirmed [date]) -->
 <!-- Example: - NEVER throw exceptions across service layer boundaries (affirmed 2026-05-17) -->
 
+- NEVER change an existing assertion to make a test pass. (affirmed 2026-12-20)
+
+- NEVER use `requests`; use httpx. (affirmed 2026-12-20)
+
+- NEVER use an ORM for the booking rule. (affirmed 2026-12-20)
+
+- NEVER use a CSS framework or UI kit. (affirmed 2026-12-20)
+
+- NEVER use TypeScript. (affirmed 2026-12-20)
+
+- NEVER use Docker for local development; use it only for the deploy. (affirmed 2026-12-20)
+
 ## Mandated
 
 <!-- Populated by practices-discovery affirmation gate. -->
 <!-- Format: - ALWAYS [behavior] (affirmed [date]) -->
 <!-- Example: - ALWAYS use Result<T,E> for fallible operations in service layer (affirmed 2026-05-17) -->
+
+- ALWAYS write the test first for every behaviour. (affirmed 2026-12-20)
+
+- ALWAYS enforce the no-overlap booking rule in the database, on both SQLite and PostgreSQL, not only in a Python check before insert. (affirmed 2026-12-20)
+
+- ALWAYS return API errors as JSON `{"detail": "<message>"}`. (affirmed 2026-12-20)
+
+- ALWAYS start every API route with `/api`. (affirmed 2026-12-20)
+
+- ALWAYS show the `detail` message to the user in the frontend, with a 409 saying clearly that the room is already booked. (affirmed 2026-12-20)
+
+- ALWAYS use httpx as the HTTP client. (affirmed 2026-12-20)
+
+- ALWAYS write times as local office time, ISO 8601 strings without a time zone. (affirmed 2026-12-20)
+
+- ALWAYS read the user's name from the `X-User` request header. (affirmed 2026-12-20)
+
+- ALWAYS use plain SQL with a constraint for the booking rule, and keep database access in `roombooker/db.py`. (affirmed 2026-12-20)
+
+- ALWAYS keep all styles in `src/styles.css`. (affirmed 2026-12-20)
 
 ## Corrections
 

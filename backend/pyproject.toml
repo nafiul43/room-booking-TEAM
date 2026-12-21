@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roombooker"
+version = "0.1.0"
+description = "Room Booker API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+postgres = [
+    "psycopg[binary]",
+]
+dev = [
+    "pytest",
+    "ruff",
+    "httpx",
+]
+
+[tool.setuptools.packages.find]
+include = ["roombooker*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# One assertion line of u3-booking is 105 characters; the assertion guard forbids rewording it.
+"tests/test_bookings_api.py" = ["E501"]

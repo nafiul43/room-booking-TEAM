@@ -1,0 +1,23 @@
+{
+  "stage": "code-generation",
+  "unit": "u3-booking",
+  "version": 1,
+  "writes": [
+    { "path": "backend/roombooker/db.py" },
+    { "path": "backend/roombooker/api.py" },
+    { "path": "backend/pyproject.toml" },
+    { "path": "backend/tests/test_bookings_db.py" },
+    { "path": "backend/tests/test_bookings_api.py" },
+    { "path": "backend/tests/test_bookings_postgres.py" },
+    { "path": "frontend/src/App.jsx" },
+    { "path": "frontend/src/styles.css" },
+    { "path": "frontend/src/api.js" },
+    { "path": "frontend/src/RoomsSection.jsx" },
+    { "path": "frontend/src/bookingTimes.js" },
+    { "path": "frontend/src/bookingTimes.test.js" },
+    { "path": "frontend/src/BookingForm.jsx" },
+    { "path": "frontend/src/BookingForm.test.jsx" },
+    { "path": "frontend/src/BookingSection.jsx" },
+    { "path": "frontend/src/BookingSection.test.jsx" }
+  ]
+}

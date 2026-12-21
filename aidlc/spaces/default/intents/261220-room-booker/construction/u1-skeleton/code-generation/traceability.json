@@ -1,0 +1,24 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-skeleton",
+  "upstream_ids": ["AC4.2.1","AC4.2.2","NFR4.3","NFR4.4","NFR2.1","NFR2.2","NFR6.1","NFR2.3","NFR6.2","NFR4.5","NFR4.6","NFR6.3","BR1.1","BR1.3","BR1.2","BR1.4","BR1.5"],
+  "coverage": [
+    { "id": "AC4.2.1", "status": "OK", "target": "frontend/src/ApiBadge.jsx" },
+    { "id": "AC4.2.2", "status": "OK", "target": "frontend/src/ApiBadge.jsx" },
+    { "id": "NFR4.3", "status": "OK", "target": "frontend/src/ApiBadge.jsx" },
+    { "id": "NFR4.4", "status": "OK", "target": "Makefile" },
+    { "id": "NFR2.1", "status": "OK", "target": "backend/roombooker/api.py" },
+    { "id": "NFR2.2", "status": "OK", "target": "backend/tests/test_routes.py" },
+    { "id": "NFR6.1", "status": "OK", "target": "backend/roombooker/db.py" },
+    { "id": "NFR2.3", "status": "OK", "target": "backend/tests/test_health.py" },
+    { "id": "NFR6.2", "status": "OK", "target": "backend/tests/test_health.py" },
+    { "id": "NFR4.5", "status": "OK", "target": "frontend/src/ApiBadge.jsx" },
+    { "id": "NFR4.6", "status": "OK", "target": "frontend/src/ApiBadge.test.jsx" },
+    { "id": "NFR6.3", "status": "OK", "target": "backend/tests/test_db.py" },
+    { "id": "BR1.1", "status": "OK", "target": "backend/tests/test_health.py" },
+    { "id": "BR1.2", "status": "OK", "target": "frontend/src/ApiBadge.test.jsx" },
+    { "id": "BR1.3", "status": "OK", "target": "frontend/src/ApiBadge.test.jsx" },
+    { "id": "BR1.4", "status": "OK", "target": "frontend/src/ApiBadge.test.jsx" },
+    { "id": "BR1.5", "status": "OK", "target": "backend/tests/test_errors.py" }
+  ]
+}

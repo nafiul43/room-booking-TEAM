@@ -1,0 +1,19 @@
+{
+  "stage": "nfr-design",
+  "unit": "u4-my-bookings",
+  "upstream_ids": ["NFR1.5", "NFR1.7", "NFR1.8", "NFR1.9", "NFR1.10", "NFR2.12", "NFR2.13", "NFR2.14", "NFR2.15", "NFR2.16", "NFR4.12", "NFR6.7"],
+  "coverage": [
+    { "id": "NFR1.5", "status": "OK", "target": "performance-design.md NFR1.8" },
+    { "id": "NFR1.7", "status": "OK", "target": "performance-design.md NFR1.7" },
+    { "id": "NFR1.8", "status": "OK", "target": "performance-design.md NFR1.8" },
+    { "id": "NFR1.9", "status": "OK", "target": "performance-design.md NFR1.9" },
+    { "id": "NFR1.10", "status": "OK", "target": "reliability-design.md NFR1.10" },
+    { "id": "NFR2.12", "status": "OK", "target": "security-design.md NFR2.12" },
+    { "id": "NFR2.13", "status": "OK", "target": "security-design.md NFR2.13" },
+    { "id": "NFR2.14", "status": "OK", "target": "security-design.md NFR2.14" },
+    { "id": "NFR2.15", "status": "OK", "target": "security-design.md NFR2.15" },
+    { "id": "NFR2.16", "status": "OK", "target": "observability-design.md NFR2.16" },
+    { "id": "NFR4.12", "status": "OK", "target": "reliability-design.md NFR4.12" },
+    { "id": "NFR6.7", "status": "OK", "target": "reliability-design.md NFR6.7" }
+  ]
+}

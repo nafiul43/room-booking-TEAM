@@ -1,0 +1,17 @@
+{
+  "stage": "nfr-design",
+  "unit": "u1-skeleton",
+  "upstream_ids": ["NFR4.3", "NFR4.4", "NFR2.1", "NFR2.2", "NFR6.1", "NFR2.3", "NFR6.2", "NFR4.5", "NFR4.6", "NFR6.3"],
+  "coverage": [
+    { "id": "NFR4.3", "status": "OK", "target": "2 second limit on the page's single health request (performance-design.md)" },
+    { "id": "NFR4.4", "status": "OK", "target": "make verify runs everything with no manual step (performance-design.md)" },
+    { "id": "NFR2.1", "status": "OK", "target": "three error handlers keep every error in the detail shape; fixed sentence for unexpected errors (security-design.md)" },
+    { "id": "NFR2.2", "status": "OK", "target": "all routes registered under /api, with a route-list test (security-design.md)" },
+    { "id": "NFR6.1", "status": "OK", "target": "DATABASE_URL environment variable, no secrets in code (security-design.md)" },
+    { "id": "NFR2.3", "status": "OK", "target": "health route reads no header and returns only status ok (security-design.md)" },
+    { "id": "NFR6.2", "status": "OK", "target": "health route does no database work (scalability-design.md)" },
+    { "id": "NFR4.5", "status": "OK", "target": "shell renders first, a failed health request sets the badge, no uncaught error (reliability-design.md)" },
+    { "id": "NFR4.6", "status": "OK", "target": "one health request per load, no automatic retry (reliability-design.md)" },
+    { "id": "NFR6.3", "status": "OK", "target": "SQLite file when DATABASE_URL is not set (reliability-design.md)" }
+  ]
+}

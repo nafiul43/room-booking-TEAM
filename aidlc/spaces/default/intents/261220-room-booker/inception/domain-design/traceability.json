@@ -1,0 +1,17 @@
+{
+  "stage": "domain-design",
+  "upstream_ids": ["US1.1", "US1.2", "US1.3", "US2.1", "US2.2", "US3.1", "US3.2", "US4.1", "US4.2", "US5.1", "US5.2"],
+  "coverage": [
+    { "id": "US1.1", "status": "OK", "target": "Api" },
+    { "id": "US1.2", "status": "OK", "target": "Room" },
+    { "id": "US1.3", "status": "OK", "target": "Store" },
+    { "id": "US2.1", "status": "OK", "target": "Booking" },
+    { "id": "US2.2", "status": "OK", "target": "Store" },
+    { "id": "US3.1", "status": "OK", "target": "Booking" },
+    { "id": "US3.2", "status": "OK", "target": "Api" },
+    { "id": "US4.1", "status": "OK", "target": "WebApp" },
+    { "id": "US4.2", "status": "OK", "target": "WebApp" },
+    { "id": "US5.1", "status": "OK", "target": "Api" },
+    { "id": "US5.2", "status": "OK", "target": "Api" }
+  ]
+}

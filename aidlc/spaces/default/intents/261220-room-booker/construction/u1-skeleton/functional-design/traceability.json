@@ -1,0 +1,13 @@
+{
+  "stage": "functional-design",
+  "unit": "u1-skeleton",
+  "upstream_ids": ["AC4.2.1", "AC4.2.2"],
+  "coverage": [
+    { "id": "AC4.2.1", "status": "OK", "target": "BR1.1, BR1.2" },
+    { "id": "AC4.2.2", "status": "OK", "target": "BR1.3" }
+  ],
+  "reverse": [
+    { "id": "BR1.4", "status": "N/A", "target": "page behaviour for the badge's waiting state and single check, decided in Q2" },
+    { "id": "BR1.5", "status": "N/A", "target": "technical rule from NFR2 for error shape and route prefix" }
+  ]
+}

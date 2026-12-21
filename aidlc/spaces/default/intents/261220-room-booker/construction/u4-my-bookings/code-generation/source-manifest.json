@@ -1,0 +1,23 @@
+{
+  "stage": "code-generation",
+  "unit": "u4-my-bookings",
+  "version": 1,
+  "writes": [
+    { "path": "backend/roombooker/db.py" },
+    { "path": "backend/roombooker/api.py" },
+    { "path": "backend/tests/test_my_bookings_db.py" },
+    { "path": "backend/tests/test_my_bookings_api.py" },
+    { "path": "frontend/src/ConfirmDialog.jsx" },
+    { "path": "frontend/src/ConfirmDialog.test.jsx" },
+    { "path": "frontend/src/MyBookingsSection.jsx" },
+    { "path": "frontend/src/MyBookingsSection.test.jsx" },
+    { "path": "frontend/src/RoomList.jsx" },
+    { "path": "frontend/src/RoomList.test.jsx" },
+    { "path": "frontend/src/RoomsSection.jsx" },
+    { "path": "frontend/src/BookingForm.jsx" },
+    { "path": "frontend/src/BookingSection.jsx" },
+    { "path": "frontend/src/App.jsx" },
+    { "path": "frontend/src/App.test.jsx" },
+    { "path": "frontend/src/styles.css" }
+  ]
+}

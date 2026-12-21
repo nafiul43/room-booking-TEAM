@@ -1,0 +1,20 @@
+{
+  "stage": "functional-design",
+  "unit": "u4-my-bookings",
+  "upstream_ids": ["AC1.3.1","AC1.3.2","AC1.3.3","AC3.1.1","AC3.1.2","AC3.2.1","AC3.2.2","AC3.2.3"],
+  "coverage": [
+    { "id": "AC1.3.1", "status": "OK", "target": "BR4.6, BR4.7" },
+    { "id": "AC1.3.2", "status": "OK", "target": "BR4.8, BR4.10" },
+    { "id": "AC1.3.3", "status": "OK", "target": "BR4.6" },
+    { "id": "AC3.1.1", "status": "OK", "target": "BR4.1, BR4.2, BR4.3" },
+    { "id": "AC3.1.2", "status": "OK", "target": "BR4.2, BR4.9" },
+    { "id": "AC3.2.1", "status": "OK", "target": "BR4.5" },
+    { "id": "AC3.2.2", "status": "OK", "target": "BR4.4" },
+    { "id": "AC3.2.3", "status": "OK", "target": "BR4.4" }
+  ],
+  "reverse": [
+    { "id": "BR4.11", "status": "N/A", "target": "technical rule: upgrade an older database in place; follows from the choice Q1 = A" },
+    { "id": "BR2.7", "status": "N/A", "target": "rule owned by u2-rooms (the page stops before sending with no name); this Unit reuses it" },
+    { "id": "BR3.12", "status": "N/A", "target": "rule owned by u3-booking (cascade of slots); this Unit relies on it" }
+  ]
+}
